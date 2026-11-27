@@ -1,17 +1,17 @@
 class ZlrdLite < Formula
   desc "Fast log viewer (reader-only, lightweight build)"
   homepage "https://github.com/alaleks/zlrd"
-  version "1.3.6"
+  version "1.3.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/alaleks/zlrd/releases/download/v1.3.6/zlrd-lite-aarch64-macos.tar.gz"
-      sha256 "b633b6f7fb2404670ed1ee0921f470534ddcb80ff2a8de8f3a32eb3b7e000d7f"
+      url "https://github.com/alaleks/zlrd/releases/download/v1.3.7/zlrd-lite-aarch64-macos.tar.gz"
+      sha256 "90be9df7c483e7bf8959d6c35008411594cee0291df4533393542f4c90187d1d"
     end
     on_intel do
-      url "https://github.com/alaleks/zlrd/releases/download/v1.3.6/zlrd-lite-x86_64-macos.tar.gz"
-      sha256 "3ae8d65915f8ef1eaca494236e708b167baf335726547bc794f2100cd537796a"
+      url "https://github.com/alaleks/zlrd/releases/download/v1.3.7/zlrd-lite-x86_64-macos.tar.gz"
+      sha256 "b49c7761b513f726e4f7d219de42730587e135db428331ae6f5769ff8b48b883"
     end
   end
 

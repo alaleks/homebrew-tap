@@ -1,17 +1,17 @@
 class Zlrd < Formula
   desc "Fast log viewer: tail/grep alternative with filtering and coloring"
   homepage "https://github.com/alaleks/zlrd"
-  version "1.3.6"
+  version "1.3.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/alaleks/zlrd/releases/download/v1.3.6/zlrd-aarch64-macos.tar.gz"
-      sha256 "43b90d12d5ffb73f1898b0e673b2be2cc4fc45f20be32105081d06219788cfe5"
+      url "https://github.com/alaleks/zlrd/releases/download/v1.3.7/zlrd-aarch64-macos.tar.gz"
+      sha256 "358b41f481d471b3d599a63adef7fe2388ec4db4d9920102e76239c144e35a19"
     end
     on_intel do
-      url "https://github.com/alaleks/zlrd/releases/download/v1.3.6/zlrd-x86_64-macos.tar.gz"
-      sha256 "57012d0da0ca2779bb0469b9640e2ea09ff120936515b80c886916a8ee3fc502"
+      url "https://github.com/alaleks/zlrd/releases/download/v1.3.7/zlrd-x86_64-macos.tar.gz"
+      sha256 "32f925d06e0f4c5766cfa672aff43dbb9e892cd9c8d6a76760e9b2ccd5e77755"
     end
   end
 
